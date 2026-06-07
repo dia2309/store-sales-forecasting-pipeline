@@ -1,0 +1,8 @@
+# Environments
+.venv/
+env/
+__pycache__/
+
+# Databases and large data files
+*.db
+data/
